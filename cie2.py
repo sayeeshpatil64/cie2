@@ -8,7 +8,9 @@ name = sys.argv[1]
 branch = sys.argv[2]
 fees_paid = float(sys.argv[3])
 balance = float(sys.argv[4])
+
 else:
+
 student name = "sayeesh"
 branch = "bca"
 fees paid = "90000"
